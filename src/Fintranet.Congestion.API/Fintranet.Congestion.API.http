@@ -1,0 +1,6 @@
+@Fintranet.Congestion.API_HostAddress = http://localhost:5016
+
+GET {{Fintranet.Congestion.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
